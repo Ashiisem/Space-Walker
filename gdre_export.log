@@ -1,0 +1,36 @@
+GDRE Tools v2.5.0-beta.4
+Windows 10.0.19045, NVIDIA GeForce GTX 1650, vulkan
+Opening file: E:/Games/Web games/starcatcher/index.pck
+Multiple passing candidates for bytecode version 13:
+3.5.0-stable (a7aad78), 3.2.0-stable (5565f55)
+Choosing only one that matches engine version: 3.5.0-stable (a7aad78).
+Loaded 90 imported files
+Detected Engine Version: 3.5.0
+Detected Bytecode Revision: 3.5.0-stable (a7aad78)
+Verified 248 files, no errors detected!
+Extracted 248 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     28
+Failed scripts:                         0
+Imported resources for export session:  90
+Successfully converted:                 90
+Lossy:                                  0
+Rewrote metadata:                       0
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 3.5.0 to edit the project.
+
+*******************************************************************************
+
